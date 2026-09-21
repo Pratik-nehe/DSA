@@ -17,7 +17,7 @@ int main()
     {
         if(a[i]==key)
         {
-            printf("\n Element found %d \t at Position%d ",key,i);
+            printf("\n Your  Element Is  found %d \t at Position%d ",key,i);
             found=1;
             break;
         }
