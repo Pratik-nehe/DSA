@@ -29,7 +29,7 @@ int main(){
 
     printf("The hash table is\n");
     for(i=0;i<10;i++){
-        printf("%d\t",h[i]);
+        printf("%d\n",h[i]);
     }
 
 }
