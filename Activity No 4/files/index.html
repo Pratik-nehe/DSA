@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Airport Runway</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="frame">
+        <div class="top">
+            <button id="home" class="pill">HOME SCREEN</button>
+            <h1 class="banner">AIRPORT RUNWAY</h1>
+        </div>
+
+        <div class="layout">
+            <div class="stage" id="stage">
+                <div class="cloud" style="left:8%;top:10%"></div>
+                <div class="cloud big" style="left:58%;top:4%"></div>
+                <div class="cloud" style="left:84%;top:16%"></div>
+                <div class="tower">
+                    <div class="cabin"><i></i></div>
+                    <div class="roof"></div>
+                    <div class="pole"></div>
+                </div>
+                <div id="planes"></div>
+                <div class="grass"></div>
+                <div class="runway"></div>
+                <div id="msg" class="msg">Pick the plane that must land first, then press LAND.</div>
+            </div>
+
+            <aside class="panel">
+                <div class="tab">PRIORITY QUEUE</div>
+                <div id="queue" class="queue"></div>
+                <div class="foot">
+                    <div id="lives" class="hearts"></div>
+                    <button id="land" class="land">LAND</button>
+                </div>
+                <div class="score">Score <b id="score">0</b></div>
+            </aside>
+        </div>
+
+        <div id="overlay" class="overlay">
+            <div class="card">
+                <h2 id="ovTitle">Airport Runway</h2>
+                <p id="ovText">Planes are circling. Emergencies land first, then the plane with the least fuel. Click a plane (or a queue item) and press LAND. A wrong pick costs a heart, and so does a crash.</p>
+                <button id="play" class="land">PLAY</button>
+            </div>
+        </div>
+    </div>
+    <p class="ds"><b>Data structure:</b> Priority Queue (min-heap) Design And Develop By Pratik Nehe</p>
+    <script src="script.js"></script>
+</body>
+
+</html>
